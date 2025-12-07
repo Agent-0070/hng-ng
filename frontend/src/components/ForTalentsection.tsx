@@ -23,7 +23,7 @@ import background1 from '../assets/img/background1.svg';
 import downarrow from '../assets/img/downarrow.png';
 import testimonialOne from '../assets/img/abdulmujeeb.jpg';
 import testimonialTwo from '../assets/img/henry.jpg';
-import bottomBgImage from '../assets/img/rev-bg.png';
+
 
 const hireSteps = [
   {
@@ -124,7 +124,7 @@ const ForTalentSection = () => {
     setTimeout(() => {
       setAcceleratorIdx((prev) => Math.min(prev + 1, acceleratorCards.length - 1));
       setAccelAnimating(false);
-    }, 350);
+    }, 500);
   };
 
   const handlePrev = () => {
@@ -133,17 +133,17 @@ const ForTalentSection = () => {
     setTimeout(() => {
       setAcceleratorIdx((prev) => Math.max(prev - 1, 0));
       setAccelAnimating(false);
-    }, 350);
+    }, 500);
   };
 
   return (
     <section className='w-full py-16 px-2 md:px-0'>
       {/*For talent no limit */}
-      <div className='max-w-8xl mx-auto mt-20 md:mt-40 px-4 sm:px-4 lg:px-26 text-center'>
-        <h1 className='text-5xl font-bold mb-3'>No Limit, No Boundaries</h1>
+      <div className='max-w-8xl mx-auto mt-0 md:mt-40 px-4 sm:px-4 lg:px-26 text-center'>
+        <h1 className='md:text-5xl text-[25px] font-bold mb-3'>No Limit, No Boundaries</h1>
         <div className='flex flex-row items-center justify-center gap-4'>
           <img src={hndtorightarrow} alt='' className='h-12 w-12' />
-          <p className='text-5xl text-[#00AFFF] font-bold'>Our Solutions</p>
+          <p className='md:text-5xl text-[25px] text-[#00AFFF] font-bold'>Our Solutions</p>
           <img src={flashHNGicon} alt='' className='h-12 w-12 ' />
         </div>
       </div>
@@ -214,7 +214,7 @@ const ForTalentSection = () => {
             return (
               <div
                 key={step.key}
-                className="absolute left-0 right-0 mx-auto transition-all duration-300"
+                className="absolute left-0 right-0 mx-auto transition-all duration-500"
                 style={{
                   zIndex: idx + 1,
                   marginTop: `-${(arr.length - idx - 1) * 20}px`, // 20px step margin
@@ -223,7 +223,8 @@ const ForTalentSection = () => {
                   width: `${widthPercent}%`,
                   maxWidth: '1280px',
                   left: '50%',
-                  transform: `translateX(-50%)`,
+                  transform: `translateX(-50%) translateZ(0)`,
+                  transitionTimingFunction: 'cubic-bezier(0.25,0.46,0.45,0.94)',
                 }}
               >
                 <div className={`rounded-lg`} style={{ background: step.bg }}>
@@ -276,18 +277,18 @@ const ForTalentSection = () => {
        {/* Integrate Job-Ready Talent section (moves below on mobile, right on desktop) */}
        <div className="w-full flex justify-center mt-45 md:mt-55 mb-10 md:my-20 px-6 lg:-mt-5 lg:px-12 order-2 md:order-2">
          <div>
-           <h2 className='text-3xl md:text-3xl font-bold mb-3'>
+           <h2 className='text-xl md:text-3xl font-bold mb-3'>
              Integrate Job-Ready Talent with Unique Skills into Your
-             <br className="hidden md:block" />
-             Business with Ease
+            
+              Business with Ease
            </h2>
-           <p className='text-ssm text-gray-700'>
+           <p className='md:text-ssm text-[14px] text-gray-700'>
              Stop searching for the right fit. We empower businesses like yours by providing direct access to a
-             <br className="hidden md:block" />
+             
              uniquely nurtured talent pool of job-ready professionals. Each individual is equipped through our
-             <br className="hidden md:block" />
+            
              meticulous development process with the essential skills and expertise to immediately contribute to
-             <br className="hidden md:block" />
+            
              your business or product needs helping you achieve your goals faster.
            </p>
          </div>
@@ -301,8 +302,8 @@ const ForTalentSection = () => {
      {/* Accelerator section heading and nav */}
     <div className="flex flex-col md:flex-row items-center justify-between max-w-[85%] mx-auto mt-12 gap-4 md:gap-0">
       <div className="flex flex-col items-center md:items-start w-full md:w-auto text-center md:text-left">
-        <h2 className="text-3xl md:text-3xl font-bold mb-2">More than an accelerator</h2>
-        <p className="text-gray-700">Upskill yourself in many ways - Internship, Webinars, Virtual networking & more</p>
+        <h2 className="text-xl md:text-3xl font-bold mb-2">More than an accelerator</h2>
+        <p className="text-gray-700 md:text-[15px] text-[13px]">Upskill yourself in many ways - Internship, Webinars, Virtual networking & more</p>
       </div>
       <div className="flex items-center gap-3 w-full md:w-auto justify-center md:justify-end mt-4 md:mt-0">
         <button
@@ -314,7 +315,7 @@ const ForTalentSection = () => {
           <img
             src={leftArrow}
             alt="Left"
-            className="w-5 h-5 hover:scale-110 transition group-hover:invert group-hover:brightness-200"
+            className="w-5 h-5 hover:scaleth-110 transition group-hover:invert group-hover:brightness-200"
           />
         </button>
         <button
@@ -342,7 +343,7 @@ const ForTalentSection = () => {
              {/* Outgoing card (slide out) */}
              {accelAnimating && (
                <div className={`w-full md:max-w-screen-2xl rounded-xl flex flex-col md:flex-row absolute top-0 left-0 overflow-visible py-7 px-2 sm:px-6 mx-auto testimonial-slide-card ${accelDirection === 'right' ? 'slide-out-left' : 'slide-out-right'}`}
-                 style={{ background: prevCard.key === 'video-courses' ? '#74E9DB' : '#BAE3F4', maxWidth: '100vw', marginLeft: 0, marginRight: 0, zIndex: 1, transition: 'transform 0.35s, opacity 0.35s' }}>
+                 style={{ background: prevCard.key === 'video-courses' ? '#74E9DB' : '#BAE3F4', maxWidth: '100vw', marginLeft: 0, marginRight: 0, zIndex: 1 }}>
                  {/* Badge at top right of card */}
                  <span className="absolute -top-7 -right-0 bg-[#01567D] text-white px-4 py-2.5 rounded-full text-sm z-30">
                    {prevCard.badge}
@@ -412,10 +413,7 @@ const ForTalentSection = () => {
                    maxWidth: '100vw',
                    marginLeft: 0,
                    marginRight: 0,
-                   zIndex: 2,
-                   transition: 'transform 0.35s, opacity 0.35s',
-                   transform: accelAnimating ? (accelDirection === 'right' ? 'translateX(100%)' : 'translateX(-100%)') : 'translateX(0)',
-                   opacity: accelAnimating ? 0 : 1
+                   zIndex: 2
                  }}>
                  {/* Badge at top right of card */}
                  <span className="absolute -top-7 -right-0 bg-[#01567D] text-white px-4 py-2.5 rounded-full text-sm z-30">
@@ -489,8 +487,8 @@ const ForTalentSection = () => {
       <div className='mmax-w-[85%] mx-auto mt-40 px-6 sm:px-4 lg:px-26'>
         <div className='flex flex-col md:flex-row justify-between gap-10'>
           {/* Left: Heading, description, button */}
-          <div className='md:w-1/2 mb-8 md:mb-0 flex flex-col items-start text-left'>
-            <h2 className='text-3xl md:text-4xl font-bold mb-3'>Frequently Asked <br/> Questions</h2>
+          <div className='md:w-1/2 mb-2 md:mb-0 flex flex-col items-start text-left'>
+            <h2 className='text-xl md:text-4xl font-bold mb-3'>Frequently Asked <br/> Questions</h2>
             <p className='text-ssm text-gray-700 mb-6'>Still have questions that aren't covered? Contact us today<br /> and get the answers you need.</p>
             <Link to="/contact" className="bg-[#01AEFF] text-white text-sm rounded-full px-3 py-3 hover:bg-gray-800 transition">Contact Us 
             <img src={rightArrow} alt="Arrow" className="inline-block h-4 w-4 ml-2 invert brightness-200" />
@@ -501,7 +499,7 @@ const ForTalentSection = () => {
           {/* FAQ Item 1 */}
           <details className="bg-[#F2FAFC] rounded-xl p-4 shadow">
             <summary className="font-semibold text-lg cursor-pointer flex items-center justify-between text-left">
-              <span className="text-left flex-1 text-ssm font-light ">What is HNG?</span>
+              <span className="text-left flex-1 md:text-ssm text-[14px] font-light ">What is HNG?</span>
               <img src={downarrow} alt="Expand" className="w-5 h-5 ml-4" />
             </summary>
             <p className="mt-2 text-gray-700 text-sm font-light flex items-start text-left">HNG is a company that is on a mission to make people
@@ -512,7 +510,7 @@ const ForTalentSection = () => {
           {/* FAQ Item 2 */}
           <details className="bg-[#F2FAFC] rounded-xl p-4 shadow">
             <summary className="font-semibold text-lg cursor-pointer flex items-center justify-between text-left">
-              <span className="text-left flex-1 text-ssm font-light leading-tight">What is HNG internship?</span>
+              <span className="text-left flex-1 md:text-ssm text-[14px] font-light leading-tight">What is HNG internship?</span>
               <img src={downarrow} alt="Expand" className="w-5 h-5 ml-4" />
             </summary>
             <p className="mt-2 text-gray-700 text-sm font-light flex items-start text-left">HNG Internship is our fast paced, competitive online bootcamp for coders,
@@ -523,7 +521,7 @@ const ForTalentSection = () => {
           {/* FAQ Item 3 */}
           <details className="bg-[#F2FAFC] rounded-xl p-4 shadow">
             <summary className="font-semibold text-lg cursor-pointer flex items-center justify-between text-left">
-              <span className="text-left flex-1 text-ssm font-light">Can companies directly recruit talent from the talent pool nurtured by HNG Tech?</span>
+              <span className="text-left flex-1 md:text-ssm text-[14px] font-light">Can companies directly recruit talent from the talent pool nurtured by HNG Tech?</span>
               <img src={downarrow} alt="Expand" className="w-5 h-5 ml-4" />
             </summary>
             <p className="mt-2 text-gray-700 text-sm font-light text-left">
@@ -535,7 +533,7 @@ const ForTalentSection = () => {
           {/* FAQ Item 4 */}
           <details className="bg-[#F2FAFC] rounded-xl p-4 shadow">
             <summary className="font-semibold text-lg cursor-pointer flex items-center justify-between text-left">
-              <span className="text-left flex-1 text-ssm font-light">Can individuals from non-technical backgrounds also benefit from HNG Tech's programs?</span>
+              <span className="text-left flex-1 md:text-ssm text-[14px] font-light">Can individuals from non-technical backgrounds also benefit from HNG Tech's programs?</span>
               <img src={downarrow} alt="Expand" className="w-5 h-5 ml-4" />
             </summary>
             <p className="mt-2 text-gray-700 text-sm font-light text-left">
@@ -580,7 +578,7 @@ const ForTalentSection = () => {
           setTimeout(() => {
             setTestimonialIdx((idx) => (idx === 0 ? testimonials.length - 1 : idx - 1));
             setAnimating(false);
-          }, 350);
+          }, 500);
         };
         const handleNext = () => {
           setDirection('right');
@@ -589,10 +587,10 @@ const ForTalentSection = () => {
           setTimeout(() => {
             setTestimonialIdx((idx) => (idx === testimonials.length - 1 ? 0 : idx + 1));
             setAnimating(false);
-          }, 350);
+          }, 500);
         };
         return (
-          <div className="w-full flex justify-center items-center pt-46">
+          <div className="w-full flex justify-center items-center md:pt-46 pt-20 pb-16">
             <div className="flex items-center w-full max-w-[95%] flex-row">
               {/* Left Arrow - always side */}
               <button
@@ -603,25 +601,25 @@ const ForTalentSection = () => {
                 <span className="text-white text-xl">&#8592;</span>
               </button>
               {/* Carousel container for animation */}
-              <div style={{ position: 'relative', width: '100%', height: '100%' }}>
+              <div style={{ position: 'relative', width: '100%', height: '100%', minHeight: '420px' }}>
                 {/* Outgoing card (slide out) */}
                 {prevIdx !== testimonialIdx && (
                   <div
-                    className={`flex flex-col md:flex-row items-center bg-[#1B1F28] rounded-xl shadow-lg w-full absolute top-0 left-0 p-10 md:p-18 overflow-hidden testimonial-slide-card ${direction === 'right' ? 'slide-out-left' : 'slide-out-right'}`}
-                    style={{ willChange: 'transform, opacity', transition: 'transform 0.35s, opacity 0.35s', zIndex: 1 }}
+                    className={`flex flex-col md:flex-row items-stretch md:items-center bg-[#1B1F28] rounded-xl shadow-lg w-full absolute top-0 left-0 p-6 md:p-18 overflow-hidden testimonial-slide-card ${direction === 'right' ? 'slide-out-left' : 'slide-out-right'}`}
+                    style={{ willChange: 'transform, opacity', zIndex: 1, minHeight: '420px' }}
                   >
                     {/* Overlay SVG background */}
                     <img src={background1} alt="Background Overlay" className="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none" style={{ opacity: 0.88 }} />
                     {/* Testimonial Image */}
-                    <div className="w-full md:w-142 md:h-100 mb-4 md:mb-0 md:mr-2 z-10 flex-shrink-0">
-                      <img src={testimonials[prevIdx].img} alt="Testimonial" className="w-full h-100 max-h-64 md:max-h-none object-cover rounded-xl" />
+                    <div className="w-full md:w-142 md:h-100 mb-4 md:mb-0 md:mr-2 z-10 flex-shrink-0 h-48 md:h-auto">
+                      <img src={testimonials[prevIdx].img} alt="Testimonial" className="w-full h-full max-h-48 md:max-h-none object-cover rounded-xl" />
                     </div>
                     {/* Testimonial Content */}
                     <div className="flex flex-col justify-center text-white flex-1 z-10 text-left md:ml-25">
-                      <p className="font-semibold text-lg md:text-2xl mb-4 md:mb-6 whitespace-pre-line pb-2 md:pb-4">{testimonials[prevIdx].text}</p>
-                      <div className="font-medium text-lg md:text-2xl mb-1 md:mb-2">{testimonials[prevIdx].name}</div>
+                      <p className="font-semibold text-[14px] md:text-2xl mb-4 md:mb-6 whitespace-pre-line pb-2 md:pb-4">{testimonials[prevIdx].text}</p>
+                      <div className="font-medium text-[14px] md:text-2xl mb-1 md:mb-2">{testimonials[prevIdx].name}</div>
                       <div className="flex items-center gap-2">
-                        <span className="text-[#B0B3B8] text-ssm md:text-ssm font-light">{testimonials[prevIdx].label}</span>
+                        <span className="text-[#B0B3B8] md:text-[14px] md:text-ssm font-light">{testimonials[prevIdx].label}</span>
                         <span className="relative inline-block">
                           <a href="#" className="text-[#00B2FF] font-medium text-ssm md:text-ssm" style={{ textDecoration: 'none' }}>{testimonials[prevIdx].link} <span className="ml-1">&#8594;</span></a>
                           <span style={{ position: 'absolute', left: 0, right: 0, bottom: -6, height: '2px', background: '#00B2FF', borderRadius: '1px' }}></span>
@@ -632,29 +630,27 @@ const ForTalentSection = () => {
                 )}
                 {/* Incoming card (slide in) */}
                 <div
-                  className={`flex flex-col md:flex-row items-center bg-[#1B1F28] rounded-xl shadow-lg w-full relative p-10 md:p-18 overflow-hidden testimonial-slide-card${animating ? (direction === 'right' ? ' slide-in-right' : ' slide-in-left') : ''}`}
+                  className={`flex flex-col md:flex-row items-stretch md:items-center bg-[#1B1F28] rounded-xl shadow-lg w-full relative p-6 md:p-18 overflow-hidden testimonial-slide-card${animating ? (direction === 'right' ? ' slide-in-right' : ' slide-in-left') : ''}`}
                   style={{
                     willChange: 'transform, opacity',
-                    transition: 'transform 0.35s, opacity 0.35s',
                     zIndex: 2,
-                    transform: prevIdx !== testimonialIdx ? (direction === 'right' ? 'translateX(100%)' : 'translateX(-100%)') : 'translateX(0)',
-                    opacity: prevIdx !== testimonialIdx ? 0 : 1
+                    minHeight: '420px'
                   }}
                 >
                   {/* Overlay SVG background */}
                   <img src={background1} alt="Background Overlay" className="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none" style={{ opacity: 0.88 }} />
                   {/* Testimonial Image */}
-                  <div className="w-full md:w-142 md:h-100 mb-4 md:mb-0 md:mr-2 z-10 flex-shrink-0">
-                    <img src={t.img} alt="Testimonial" className="w-full h-100 max-h-64 md:max-h-none object-cover rounded-xl" />
+                  <div className="w-full md:w-142 md:h-100 mb-4 md:mb-0 md:mr-2 z-10 flex-shrink-0 h-48 md:h-auto">
+                    <img src={t.img} alt="Testimonial" className="w-full h-full max-h-48 md:max-h-none object-cover rounded-xl" />
                   </div>
                   {/* Testimonial Content */}
                   <div className="flex flex-col justify-center text-white flex-1 z-10 text-left md:ml-25">
-                    <p className="font-semibold text-lg md:text-2xl mb-4 md:mb-6 whitespace-pre-line pb-2 md:pb-4">{t.text}</p>
-                    <div className="font-medium text-lg md:text-2xl mb-1 md:mb-2">{t.name}</div>
+                    <p className="font-semibold text-[13px] md:text-2xl mb-4 md:mb-6 whitespace-pre-line pb-2 md:pb-4">{t.text}</p>
+                    <div className="font-medium text-[13px] md:text-2xl mb-1 md:mb-2">{t.name}</div>
                     <div className="flex items-center gap-2">
-                      <span className="text-[#B0B3B8] text-ssm md:text-ssm font-light">{t.label}</span>
+                      <span className="text-[#B0B3B8] text-[13px] md:text-ssm font-light">{t.label}</span>
                       <span className="relative inline-block">
-                        <a href="#" className="text-[#00B2FF] font-medium text-ssm md:text-ssm" style={{ textDecoration: 'none' }}>{t.link} <span className="ml-1">&#8594;</span></a>
+                        <a href="#" className="text-[#00B2FF] font-medium text-[13px] md:text-ssm" style={{ textDecoration: 'none' }}>{t.link} <span className="ml-1">&#8594;</span></a>
                         <span style={{ position: 'absolute', left: 0, right: 0, bottom: -6, height: '2px', background: '#00B2FF', borderRadius: '1px' }}></span>
                       </span>
                     </div>
@@ -675,9 +671,7 @@ const ForTalentSection = () => {
       })()}
       {/* Cityscape Illustration (placeholder) */}
       {/* Bottom bg image */}
-      <div className="relative mt-20">
-        <img src={bottomBgImage} alt="Bottom Background" className="w-full h-auto" />
-      </div>
+      
     </section>
   )
 }

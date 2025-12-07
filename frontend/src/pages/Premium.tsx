@@ -84,14 +84,14 @@ const Premium = () => {
             <span className="font-light text-sm md:text-base">Premium</span>
           </div>
           <div className="w-full max-w-none md:max-w-[900px] lg:max-w-[1200px]">
-            <h1 className="text-3xl md:text-6xl font-bold text-white mb-8">Expand Your<br/> Horizons with HNG<br/> Network.</h1>
+            <h1 className="text-3xl md:text-6xl font-bold text-white mb-8">Expand Your Horizons with HNG Network.</h1>
             <p className='text-ssm md:text-ssm text-white font-light mb-4'> Success is not just about what you know, but also about who you know. HNG<br/>
               Premium Network connects you to the top techies, allows you grow your career <br/>
                and collaborate with others. Don't work alone. <br/></p>
               
           </div>
           <div>
-            <Link to="/register" className="mt-6 inline-block shadow-[-31px_-25px_45px_-9px_#00000027] bg-white px-6 py-6 
+            <Link to="/register" className="mt-6 inline-block shadow-[-31px_-25px_45px_-9px_#00000027] bg-white px-6 md:py-6 py-3
               rounded-xl hover:bg-gray-100 transition font-light text-ssm md:text-ssm">Join the network
               
             </Link>
@@ -158,7 +158,7 @@ const Premium = () => {
         <div className='max-w-[100rem] mx-auto px-6 md:px-18 py-12 md:py-20 text-center'>
           <div className='flex flex-col md:flex-row justify-between gap-4 md:gap-8'>
              <div className='flex-1'>
-               <img src={modellearn} alt='modern image' className='w-full h-200 rounded-xl' />
+               <img src={modellearn} alt='modern image' className='w-full md:h-200 rounded-xl' />
              </div>
 
              {/* Right: Cards */}
@@ -198,7 +198,7 @@ const Premium = () => {
       <section className='w-full'>
         <div className='max-w-[100rem] mx-auto px-6 md:px-18 py-12 md:py-20 '>
             <div className='max-w-5xl mx-auto mb-8 text-center'>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#1A2236] mb-4">
+              <h2 className="text-2xl md:text-4xl font-bold text-[#1A2236] mb-4">
       The Power Of HNG Network!
     </h2>
     <p className="text-sm md:text-ssm text-[#22223B] font-[400] mb-8 ">
@@ -371,7 +371,7 @@ const Premium = () => {
           {/* Left: Heading, description, button */}
           <div className='md:w-1/2 mb-8 md:mb-0 flex flex-col items-start text-left'>
             <h2 className='text-3xl md:text-4xl font-bold mb-3'>Frequently Asked <br/> Questions</h2>
-            <p className='text-ssm text-gray-700 mb-6'>Still have questions that aren't covered? Contact us today<br /> and get the answers you need.</p>
+            <p className='md:text-ssm text-[15px] text-gray-700 mb-6'>Still have questions that aren't covered? Contact us today and get the answers you need.</p>
             <Link to="/contact" className="bg-[#01AEFF] text-white text-sm rounded-full px-3 py-3 hover:bg-gray-800 transition">Contact Us 
             <img src={rightArrow} alt="Arrow" className="inline-block h-4 w-4 ml-2 invert brightness-200" />
             </Link>
@@ -381,7 +381,7 @@ const Premium = () => {
           {/* FAQ Item 1 */}
           <details className="bg-[#F2FAFC] rounded-xl p-3 shadow">
             <summary className="font-semibold text-lg cursor-pointer flex items-center justify-between text-left">
-              <span className="text-left flex-1 text-ssm font-light ">What is HNG Premium Network?</span>
+              <span className="text-left flex-1 md:text-ssm text-[14px] font-light ">What is HNG Premium Network?</span>
               <img src={downarrow} alt="Expand" className="w-5 h-5 ml-4" />
             </summary>
             <p className="mt-2 text-gray-700 text-sm font-light flex items-start text-left">HNG Premium Network is our pool of finalists, 
@@ -390,7 +390,7 @@ const Premium = () => {
           {/* FAQ Item 2 */}
           <details className="bg-[#F2FAFC] rounded-xl p-3 shadow">
             <summary className="font-semibold text-lg cursor-pointer flex items-center justify-between text-left">
-              <span className="text-left flex-1 text-ssm font-light leading-tight">What are the benefits of joining the HNG Premium Network?</span>
+              <span className="text-left flex-1 md:text-ssm text-[14px] font-light leading-tight">What are the benefits of joining the HNG Premium Network?</span>
               <img src={downarrow} alt="Expand" className="w-5 h-5 ml-4" />
             </summary>
             <p className="mt-2 text-gray-700 text-sm font-light flex items-start text-left">- Network with fellow tech 
@@ -403,7 +403,7 @@ const Premium = () => {
           {/* FAQ Item 3 */}
           <details className="bg-[#F2FAFC] rounded-xl p-3 shadow">
             <summary className="font-semibold text-lg cursor-pointer flex items-center justify-between text-left">
-              <span className="text-left flex-1 text-ssm font-light">What are the criteria to join the HNG Premium Network?</span>
+              <span className="text-left flex-1 md:text-ssm text-[14px] font-light">What are the criteria to join the HNG Premium Network?</span>
               <img src={downarrow} alt="Expand" className="w-5 h-5 ml-4" />
             </summary>
             <p className="mt-2 text-gray-700 text-sm font-light text-left">

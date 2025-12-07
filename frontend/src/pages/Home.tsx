@@ -30,18 +30,18 @@ function TabSection() {
         </button>
       </div>
     
-      <div className='w-full flex flex-col items-center justify-center mt-26'>
+      <div className='w-full flex flex-col items-center justify-center md:mt-26 mt-10'>
         {activeTab === 'talent' ? (
             // Talent Section
             <>
-          <div className='flex flex-col md:flex-row items-center justify-center gap-26 w-full max-w-7xl '>
-            <div className='relative w-[400px] h-[500px] rounded-3xl overflow-hidden  flex-shrink-0'>
-              <img src={talentimg} alt="Talent" className="w-full h-full object-cover"/>
+          <div className='flex flex-col md:flex-row items-center justify-center gap-26 w-full max-w-7xl md:px-0 px-5'>
+            <div className='relative w-[400px] h-[500px] md:rounded-3xl overflow-hidden  flex-shrink-0 md:px-0 px-5'>
+              <img src={talentimg} alt="Talent" className="w-full h-full object-contain"/>
 
             </div>
-            <div className="flex-1 text-left max-w-3xl mx-auto px-8">
-              <h2 className="text-5xl md:text-5xl font-bold mb-4 text-[#22223b]">We bring the spark to your<br/> Tech journey.</h2>
-              <p className="text-base md:text-ssm text-[#22223b] mb-4">
+            <div className="flex-1 text-left max-w-3xl mx-auto ">
+              <h2 className="text-2xl md:text-5xl font-bold mb-4 text-[#22223b]">We bring the spark to your<br/> Tech journey.</h2>
+              <p className="text-[15px] md:text-ssm text-[#22223b] mb-4">
                 HNG will transform your Tech Career.<br />
                 We offer you various pathways that allow you to upskill yourself into a valuable contributor in the technology space. By joining one of our programs, you will gain
                  valuable skills, significantly<br/> improve your knowledge, and build a network of like-minded people that will take you to the next<br/> level.
@@ -120,9 +120,9 @@ const Home = () => {
           className='w-full relative flex flex-col items-center justify-center text-center text-white min-h-[80vh] overflow-hidden'
           style={{ backgroundColor: '#02afff' }}
         >
-          <div className="relative z-20 flex flex-col items-center justify-center pt-8 pb-40 w-full">
-            <h1 className="text-5xl md:text-7xl font-bold mb-4 drop-shadow-lg">WELCOME TO <br />HNG!</h1>
-            <p className="text-base md:text-lg max-w-5xl mx-auto mb-8 text-white/90 font-light">
+          <div className="relative z-20 flex flex-col items-center justify-center pt-8 pb-40 w-full md:px-0 px-5">
+            <h1 className="text-3xl md:text-7xl font-bold mb-4 drop-shadow-lg">WELCOME TO <br />HNG!</h1>
+            <p className="text-[14.5px] md:text-lg max-w-5xl mx-auto mb-8 text-white/90 font-light">
               HNG is a company with a mission — we work with the very best techies to help them enhance their <br/>skills through our
               HNG internship program and build their careers. We also work with clients to find them the best<br/> technical talent across the globe.
             </p>

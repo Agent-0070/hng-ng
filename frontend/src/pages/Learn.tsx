@@ -32,7 +32,7 @@ const Learn = () => {
             <span className="font-light text-ssm md:text-ssm ">Learn</span>
           </div>
           <div className="w-full max-w-none md:max-w-[900px] lg:max-w-[1200px]">
-            <h1 className="text-3xl md:text-6xl font-bold text-white mb-8">Launch Your Tech<br/> Career With HNG's<br/> Live, Beginner-Friendly<br/> Classes</h1>
+            <h1 className="text-3xl md:text-6xl font-bold text-white mb-8">Launch Your Tech Career With HNG's Live, Beginner-Friendly Classes</h1>
             <p className='text-ssm md:text-xl text-white font-light mb-4'> Gain in-demand tech skills with our live, beginner-friendly classes. Led by industry<br/>
                experts, these interactive sessions will equip you with the practical skills you need to <br/>
                confidently start your tech career.</p>
@@ -43,7 +43,7 @@ const Learn = () => {
         </div>
         <div className="-mt-20 md:mt-0">
           <div className="relative flex items-center justify-center w-full h-full md:-right-26 ">
-          <img src={Learnhero} alt="learn-hero" className="h-70 w-76 md:h-136 md:w-126 mx-1 " />
+          <img src={Learnhero} alt="learn-hero" className="h-70 w-76 md:h-136 md:w-126 mx-1 object-contain" />
           </div>
         </div>
       </div>
@@ -56,13 +56,13 @@ const Learn = () => {
 
     <section className='w-full py-10 px-6 md:px-30 bg-white'>
         <div className='text-center mb-10'>
-          <h2 className='text-4xl font-boldlight mb-4'>Trusted by Tech Talents in and Other Fields</h2>
-          <p className='text-xl font-light text-gray-500'>HNG Learn is chosen by Tech Talents to to learn beginner to advanced concepts across all tech tracks, ensuring they stay at the forefront of innovation and success. Here's what a few of them have to say...</p>
+          <h2 className='md:text-4xl text-[24px] font-boldlight mb-4'>Trusted by Tech Talents in and Other Fields</h2>
+          <p className='md:text-xl text-[15px] font-light text-gray-500'>HNG Learn is chosen by Tech Talents to to learn beginner to advanced concepts across all tech tracks, ensuring they stay at the forefront of innovation and success. Here's what a few of them have to say...</p>
         </div>
         <div className="w-full overflow-x-hidden flex justify-center">
           <div className="flex gap-8 animate-scroll-x" style={{ minWidth: '1800px' }}>
             {/* Testimonial 1 */}
-            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between min-w-[370px] max-w-[400px] ">
+            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between md:min-w-[370px] md:max-w-[400px] ">
               <h3 className="text-2xl font-boldlight mb-3">Life-changing!</h3>
               <p className="text-gray-500 text-sm mb-3">The mentorship and practical exercises in this backend course were a game-changer. I was able to build and deploy a full-scale API.</p>
               <div className="flex items-center mt-auto">
@@ -74,7 +74,7 @@ const Learn = () => {
               </div>
             </div>
             {/* Testimonial 2 */}
-            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between min-w-[370px] max-w-[400px] ">
+            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between md:min-w-[370px] md:max-w-[400px] ">
               <h3 className="text-2xl font-boldlight mb-3">Excellent!</h3>
               <p className="text-gray-500 text-sm mb-3">I'm proud to say that after a few months of taking this course, I passed my exam and am now an AWS Certified Cloud Practitioner!</p>
               <div className="flex items-center mt-auto">
@@ -86,7 +86,7 @@ const Learn = () => {
               </div>
             </div>
             {/* Testimonial 3 */}
-            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between min-w-[370px] max-w-[370px] ">
+            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between md:min-w-[370px] md:max-w-[400px] ">
               <h3 className="text-2xl font-boldlight mb-3">Awesome!</h3>
               <p className="text-gray-500 text-sm mb-3">The course content was incredibly detailed and practical. I've already applied several concepts to my work projects, my designs have improved.</p>
               <div className="flex items-center mt-auto">
@@ -98,7 +98,7 @@ const Learn = () => {
               </div>
             </div>
             {/* Repeat for seamless loop */}
-            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between min-w-[370px] max-w-[370px] ">
+            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between md:min-w-[370px] md:max-w-[400px] ">
               <h3 className="text-2xl font-boldlight mb-3">Life-changing!</h3>
               <p className="text-gray-500 text-sm mb-3">The mentorship and practical exercises in this backend course were a game-changer. I was able to build and deploy a full-scale API.</p>
               <div className="flex items-center mt-auto">
@@ -109,7 +109,7 @@ const Learn = () => {
                 </div>
               </div>
             </div>
-            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between min-w-[370px] max-w-[370px] ">
+            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between md:min-w-[370px] md:max-w-[400px] ">
               <h3 className="text-2xl font-boldlight mb-3">Excellent!</h3>
               <p className="text-gray-500 mb-3 text-sm">I'm proud to say that after a few months of taking this course, I passed my exam and am now an AWS Certified Cloud Practitioner!</p>
               <div className="flex items-center mt-auto">
@@ -120,7 +120,7 @@ const Learn = () => {
                 </div>
               </div>
             </div>
-            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between min-w-[400px] max-w-[400px] ">
+            <div className="bg-white rounded-[1rem] border border-[#f2f2f2] px-4.5 py-8 flex flex-col justify-between md:min-w-[370px] md:max-w-[400px] ">
               <h3 className="text-2xl font-boldlight mb-3">Awesome!</h3>
               <p className="text-gray-500 text-sm mb-3">The course content was incredibly detailed and practical. I've already applied several concepts to my work projects, my designs have improved.</p>
               <div className="flex items-center mt-auto">
@@ -256,7 +256,7 @@ function LearnSection() {
       transition={{ duration: 0.8, ease: 'easeOut' }}
     >
       <div className="max-w-8xl mx-auto px-6 md:px-30 ">
-        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">Ready to Build the Career You Want?</h2>
+        <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-2">Ready to Build the Career You Want?</h2>
         <p className="text-gray-600 mb-8">Our live classes provide the practical skills and hands-on experience you need to confidently step into your next role. With expert guidance and practical projects, you'll be prepared for the real world.</p>
         <div className="flex items-center mb-8">
           <div className="flex items-center flex-1 bg-white rounded-full border border-gray-200">
@@ -280,7 +280,7 @@ function LearnSection() {
               <div className={`rounded-xl mb-4 flex items-center justify-center h-55 ${course.color}`}> 
                 <img src={course.icon} alt="icon" className="h-30 w-30  " />
               </div>
-              <h3 className="text-lg font-semibold mb-2 text-gray-900 hover:underline">{course.title}</h3>
+              <h3 className="md:text-lg text-[14px] font-semibold mb-2 text-gray-900 hover:underline">{course.title}</h3>
               <p className="text-gray-500 mb-4">{course.desc}</p>
               <div className="flex items-center justify-between text-xs text-gray-500 mb-4">
                 <span className="flex items-center"><svg className="h-4 w-4 mr-1" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M8 17l4 4 4-4m-4-5v9"/></svg>6 Weeks</span>
@@ -337,7 +337,7 @@ function TopCategoriesSection() {
   return (
     <section className="w-full py-10">
       <div className="max-w-8xl mx-auto px-6 md:px-30 ">
-        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">Top Categories</h2>
+        <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-2">Top Categories</h2>
         <p className="text-gray-600 mb-8">Check out our bestsellers amongst learners!</p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {topCategories.map((cat, idx) => (
@@ -350,7 +350,7 @@ function TopCategoriesSection() {
               className={`group rounded-2xl ${cat.color} p-10 flex flex-col items-start justify-start shadow-md relative cursor-pointer`}
             >
               <img src={cat.icon} alt="icon" className="h-45 w-45 object-contain mb-25" />
-              <h3 className="text-2xl font-semibold text-gray-900 text-center mb-2 flex items-start ">{cat.title}</h3>
+              <h3 className="md:text-2xl text-[16px] font-semibold text-gray-900 text-center mb-2 flex items-start ">{cat.title}</h3>
               <span className="absolute top-85 right-8 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
                 <span className="flex items-center justify-center rounded-full bg-black w-15 h-15">
                   <img src={ArrowUp} alt="arrow" className="w-6 h-6 invert" />
@@ -397,7 +397,7 @@ function TopicCategory() {
   const [selectedCategoryIdx, setSelectedCategoryIdx] = useState(0);
   const [slideDirection, setSlideDirection] = useState<'left' | 'right' | null>(null);
   const [animating, setAnimating] = useState(false);
-  const [prevIndex, setPrevIndex] = useState(0);
+  const [, setPrevIndex] = useState(0);
   const currentRightList = leftCategories[selectedCategoryIdx].rightList;
 
   // Mobile navigation handlers with animation

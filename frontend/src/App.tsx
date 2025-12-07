@@ -9,10 +9,12 @@ import Footer from "./components/Footer";
 import Product from './pages/Product';
 import Contact from './pages/Contact';
 import ContactHiring from './pages/ContactHiring';
+import ScrollToTop from './components/ScrollToTop';
 
 function App() {
 	return (
 		<>
+			<ScrollToTop />
 			<Navbar />
 			<Routes>
 				<Route path="/" element={<Home />} />

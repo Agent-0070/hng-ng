@@ -92,16 +92,16 @@ const Hnginternship = () => {
       <img
   src={learnbadge}
   alt="background overlay"
-  className="absolute right-0 -bottom-55 w-[600px] h-[400px] md:w-370 md:h-270 -top-8 object-contain pointer-events-none z-0"
+  className="absolute right-0 -bottom-55 w-full h-[400px] md:w-370 md:h-270 -top-8 object-contain pointer-events-none z-0"
       />
       {/* Decorative badge on section background, right side above logo */}
       <img
   src={herobadge}
   alt="hero badge"
-  className="absolute right-4 md:right-32 top-4 md:top-16 w-16 md:w-32 h-auto object-contain z-20 pointer-events-none"
+  className="absolute right-4 md:right-32 bottom-4 md:top-16 w-16 md:w-32 h-auto object-contain z-20 pointer-events-none"
       />
       {/* Your content goes here */}
-      <div className="relative z-10 flex flex-col md:flex-row justify-between items-center max-w-[90rem] mx-auto px-8 pt-16 md:pt-36 ">
+      <div className="relative z-10 flex flex-col md:flex-row justify-between items-center max-w-[90rem] mx-auto px-8 pt-10 md:pt-36 ">
   <div className="flex-1 flex flex-col items-start justify-start text-left mt-2 md:mt-0 w-full" style={{maxWidth: 'none'}}>
           <div className="inline-flex items-center bg-white px-4 py-1 rounded-full mb-4 font-light ">
             <span className="text-sm md:text-base">HNG</span>
@@ -109,14 +109,14 @@ const Hnginternship = () => {
             <span className="font-light text-sm md:text-base">Internship</span>
           </div>
           <div className="w-full max-w-none md:max-w-[900px] lg:max-w-[1200px]">
-            <h1 className="text-3xl md:text-5xl font-bold text-white mb-8">Ready to put your skills to<br/> the test? Join HNG <br/>
+            <h1 className="text-3xl md:text-5xl font-bold text-white mb-8">Ready to put your skills to the test? Join HNG <br/>
               Internship 13!</h1>
             <p className='text-ssm md:text-ssm text-white font-light mb-4'> HNG Internship is a fast-paced bootcamp for learning digital skills.
                It's focused on advanced learners and those with some pre-knowledge, and it gets people into shape for job offers.
                 In the HNG bootcamp, you work in teams to build apps and 
               solve problems. The next cohort start date will soon be announced. Open to coders, designers, product managers and many more.</p>
           </div>
-          <div className=' flex space-x-4'>
+          <div className=' flex md:flex-row flex-col gap-6 mt-6'>
             <Link to="/register" className="bg-white rounded-full px-6 py-2 text-ssm font-semibold ">Enroll for free!
             </Link>
             <Link to="/register" className=" inline-block bg-transparent text-white border border-white px-6 py-2 
@@ -226,7 +226,7 @@ const Hnginternship = () => {
         </div>
         {/* Right: Heading, description, stats, CTA */}
         <div className="flex-2 flex flex-col justify-center items-start max-w-[700px]">
-          <h2 className="text-4xl md:text-5xl font-semibold text-[#22223B] mb-6 leading-tight">HNG is for those who believe that they are special...</h2>
+          <h2 className="text-2xl md:text-5xl font-semibold text-[#22223B] mb-6 leading-tight">HNG is for those who believe that they are special...</h2>
           <p className="text-ssm text-gray-700 mb-8">HNG is focused on the best of the best. We allow you to work with other very smart techies
              to collaboratively learn and build solutions in an 8-week, intensive bootcamp. Open to students
               and those already in jobs. At the end of the program, we offer apprenticeships and job placement
@@ -306,10 +306,10 @@ const Hnginternship = () => {
       {/* next next section */}
       <div className='w-full '>
          <div className='max-w-8xl mx-auto mt-20 md:mt-40 px-4 sm:px-4 lg:px-26 text-center'>
-            <h1 className='text-3xl md:text-5xl font-bold'>Check out past Cohorts!</h1>
+            <h1 className='text-2xl md:text-5xl font-bold'>Check out past Cohorts!</h1>
             <div className='flex flex-row items-center justify-center gap-4'>
                 <img src={hndtorightarrow} alt='' className='h-12 w-12' />
-                <p className='text-ssm md:text-ssm font-light'>Join us as we look back on the incredible journeys of our past internship cohorts!.
+                <p className='text-[15px] md:text-ssm font-light'>Join us as we look back on the incredible journeys of our past internship cohorts!.
 
           </p>
                 <img src={flashHNGicon} alt='' className='h-12 w-12 ' />
@@ -317,8 +317,8 @@ const Hnginternship = () => {
         </div>
 
         {/* image grid */}
-        <div className='max-w-8xl mx-auto mt-10 md:mt-10 px-4 sm:px-10 md:px-34 grid grid-cols-1  md:grid-cols-3 gap-8'>
-             <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+        <div className='md:max-w-8xl mx-auto mt-10 md:mt-10 px-5 md:px-34 grid grid-cols-1  md:grid-cols-3 gap-8'>
+             <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery1} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -338,7 +338,7 @@ const Hnginternship = () => {
                    </p>
              </div>
              {/*2 */}
-              <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+              <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery2} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -358,7 +358,7 @@ const Hnginternship = () => {
                    </p>
              </div>
              {/*3 */}
-              <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+              <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery3} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -378,7 +378,7 @@ const Hnginternship = () => {
                    </p>
              </div>
               {/*4 */}
-               <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+               <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery4} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -398,7 +398,7 @@ const Hnginternship = () => {
                    </p>
              </div>
               {/*5 */}
-               <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+               <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery5} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -418,7 +418,7 @@ const Hnginternship = () => {
                    </p>
              </div>
               {/*6 */}
-               <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+               <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery6} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -438,7 +438,7 @@ const Hnginternship = () => {
                    </p>
              </div>
              {/* 7 */}
-             <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+             <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery7} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -458,7 +458,7 @@ const Hnginternship = () => {
                    </p>
              </div>
              {/* 8 */}
-              <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+              <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery8} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -478,7 +478,7 @@ const Hnginternship = () => {
                    </p>
              </div>
              {/* 9 */}
-              <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+              <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery9} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -498,7 +498,7 @@ const Hnginternship = () => {
                    </p>
              </div>
               {/* 10 */}
-               <div className='bg-white rounded-xl shadow border border-gray-200 w-100 overflow-hidden '>
+               <div className='bg-white rounded-xl shadow border border-gray-200 md:w-100 overflow-hidden '>
                 <img src={gallery10} alt='cohort-image' className='w-full h-52 object-cover transform transition duration-200 ease-in-out hover:scale-110 '/>
                 <div className='flex justify-between items-center mt-4 px-5'>
                   <img src={logooBlue} alt='company-logo' className='h-7 w-auto mt-2 '/> 
@@ -525,37 +525,40 @@ const Hnginternship = () => {
          <div className='max-w-8xl mx-auto mt-20 md:mt-40 px-4 sm:px-4 lg:px-26 text-center'>
             <h1 className='text-3xl md:text-5xl font-bold'>Featured HNG Talent</h1>
             <div className='flex flex-row items-center justify-center gap-4'>
-                <img src={hndtorightarrow} alt='' className='h-12 w-12' />
-                <p className='text-ssm md:text-ssm font-light'>Many people say that HNG had a lasting, positive impact on their lives.
+                <img src={hndtorightarrow} alt='' className='md:h-12 md:w-12 w-8 h-8' />
+                <p className='text-[15px] md:text-ssm font-light'>Many people say that HNG had a lasting, positive impact on their lives.
 
           </p>
-                <img src={flashHNGicon} alt='' className='h-12 w-12 ' />
+                <img src={flashHNGicon} alt='' className='md:h-12 md:w-12 w-10 h-10 ' />
             </div>
         </div>
           {/* video grid */}
         <div className='max-w-8xl mx-auto mt-10 md:mt-10 px-4 sm:px-4 md:px-34 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 pb-20'>
           <div className=''>
-            <iframe className='h-[300px] w-full rounded-[20px] object-cover object-bottom undefined' src={vid1} title="YouTube video player" 
-            frameBorder="0" allow="accelerometer; clipboard-write; encrypted-media; 
-            gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+            <video className='h-[300px] w-full rounded-[20px] object-cover object-center' controls>
+              <source src={vid1} type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
             <div>
               <h1 className='text-ssm font-bold my-3.5'>Eleno Unodi</h1>
               <p className='text-ssm font-light'>Product Designer</p>
             </div>
           </div>
           <div className=''>
-            <iframe className='h-[300px] w-full rounded-[20px] object-cover object-bottom undefined' src={vid2} title="YouTube video player" 
-            frameBorder="0" allow="accelerometer;  clipboard-write; encrypted-media; 
-            gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+            <video className='h-[300px] w-full rounded-[20px] object-cover object-center' controls>
+              <source src={vid2} type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
             <div>
               <h1 className='text-ssm font-bold my-3.5'>James Ishaku</h1>
               <p className='text-ssm font-light'>Developer</p>
             </div>
           </div>
           <div className=''>
-            <iframe className='h-[300px] w-full rounded-[20px] object-cover object-bottom undefined' src={vid3} title="YouTube video player" 
-            frameBorder="0" allow="accelerometer; clipboard-write; encrypted-media; 
-            gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+            <video className='h-[300px] w-full rounded-[20px] object-cover object-center' controls>
+              <source src={vid3} type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
             <div>
               <h1 className='text-ssm font-bold my-3.5'>Michael Akinike</h1>
               <p className='text-ssm font-light'>Product Manager</p>
@@ -568,7 +571,7 @@ const Hnginternship = () => {
       <section className='relative mb-36 flex w-full flex-col items-center justify-center px-container-base lg:px-container-lg xl:px-container-xl'>
       <div className='sticky top-[35vh] text-center'>
         <div className='opacity-90'>
-            <h2 className='items-center justify-center text-[5rem] font-[700] tracking-tight md:text-[8rem]'>How It works</h2>
+            <h2 className='items-center justify-center text-[3rem] font-[700] tracking-tight md:text-[8rem]'>How It works</h2>
         </div>
 
       </div>
@@ -860,7 +863,7 @@ const Hnginternship = () => {
 
       {/* Final CTAI button */}
       
-      <section className="w-full px-4 sm:px-12 md:px-26">
+      <section className="w-full px-4 sm:px-12 md:px-26 pb-15">
   <div
     className="max-w-[1450px] mx-auto bg-[#E8F0FC] rounded-2xl mt-10 md:mt-20 px-2 lg:px-10 text-center py-10 md:py-20"
     style={{
@@ -872,7 +875,7 @@ const Hnginternship = () => {
   >
     <div className="flex flex-col md:flex-row items-center justify-between  gap-8 ">
       <div className="text-left  md:text-left space-y-6 max-w-xl md:max-w-2xl px-4 md:px-0">
-        <h1 className="text-3xl md:text-5xl font-bold text-[#22223B] leading-tight mb-4">
+        <h1 className="text-2xl md:text-5xl font-bold text-[#22223B] leading-tight mb-4">
           Support a Techie by gifting<br />
           them HNG Internship
         </h1>

@@ -310,7 +310,7 @@ const Hiretalent = () => {
              {/*form section */}
        <form className="space-y-6">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div className='w-[400px]'>
+        <div className='md:w-[400px]'>
           <label className="block text-sm font-light mb-1">First name *</label>
           <input className="placeholder:flex h-10 w-full rounded-md bg-transparent
            px-3 py-2 text-sm border font-light border-gray-200 outline-none" id="firstName" placeholder="Jane" value=""/>

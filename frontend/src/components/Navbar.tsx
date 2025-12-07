@@ -16,7 +16,7 @@ const Navbar = () => {
     const [menuOpen, setMenuOpen] = useState(false);
 
     return (
-        <nav className='w-full bg-[#02afff] p-4 shadow-md sticky top-0 z-50'>
+        <nav className='w-full bg-[#02afff] p-4 shadow sticky top-0 z-50'>
             <div className='max-w-8xl mx-auto px-4 sm:px-4 lg:px-26'>
                 <div className='flex items-center justify-between h-16'>
                     {/* Logo Section */}

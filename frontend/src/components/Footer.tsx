@@ -9,7 +9,7 @@ const Footer = () => {
   return (
     <section className='w-full bg-black'>
       <div className='bg-black md:px-35 px-4  text-white py-10 md:py-20'>
-        <div className=' flex flex-col md:flex-row justify-between items-center  gap-6'>
+        <div className=' flex flex-col md:flex-row justify-between md:items-center  gap-6'>
        <div className=''>
        <h1>FOR TALENTS</h1>
        <Link to="/learn"><p className='mt-4 cursor-pointer'>HNG Learn</p></Link>
@@ -46,7 +46,7 @@ const Footer = () => {
        </div>
 
        <div>
-        <div className='flex flex-row gap-3 cursor-pointer'>
+        <div className='flex flex-row gap-3 cursor-pointer mt-3'>
          <div>
           <Link to=''><img src={facebook} alt='facebook' className='h-7 w-7' /></Link>
          </div>
@@ -64,8 +64,8 @@ const Footer = () => {
        </div>
       </div>
       <hr className='mt-10 mb- border border-gray-300' />
-      <div className='text-center'>
-           <h1 className='text-[110px] font-bold'>HNG: Empowering Tech</h1>
+      <div className='text-center mt-2'>
+           <h1 className='md:text-[110px] text-[30px] font-bold'>HNG: Empowering Tech</h1>
       </div>
       </div>
  

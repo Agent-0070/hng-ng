@@ -57,19 +57,24 @@ const Navbar = () => {
 
                     {/* Right Action Buttons (Desktop) */}
                     <div className='hidden md:flex bg-[#54BFFF] rounded-full items-center border-2 border-[#AEDFFF]'>
-                        <Link to='/contact' className='px-6 py-3 text-white font-light flex items-center space-x-2'>
+                        <a
+                            href='https://wa.me/2349028495703?text=Hi%20HNG'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            className='px-6 py-3 text-white font-light flex items-center space-x-2'
+                        >
                             <span>Contact Us</span>
                             <img src={hngDivArrow} alt="Contact Arrow" className='h-4 w-3 text-white' />
-                        </Link>
+                        </a>
                     </div>
                 </div>
             </div>
 
             {/* Mobile Menu Drawer */}
                     {menuOpen && (
-                        <div className='fixed inset-0 z-40 bg-black bg-opacity-40 md:hidden' onClick={() => setMenuOpen(false)}>
+                        <div className='fixedfir inset-0 z-40 bg-black bg-opacity-40 md:hidden' onClick={() => setMenuOpen(false)}>
                             <div
-                                className='absolute top-0 left-0 w-full h-full bg-[#02afff] shadow-lg flex flex-col p-6 space-y-6'
+                                className='absolute top-0 left-0 w-full h-full bg-[#02afff] shadow-lg flex flex-col p-6'
                                 onClick={e => e.stopPropagation()}
                             >
                         <button
@@ -79,27 +84,35 @@ const Navbar = () => {
                         >
                             <img src={closeIcon} alt='Close' className='h-7 w-7' />
                         </button>
-                        <NavLink to='/hiretalent' className={({isActive}) => `flex items-center space-x-2 text-white
-                         font-light pb-1 ${isActive ? 'border-b-2 border-white' : ''}`} onClick={() => setMenuOpen(false)}>
-                            <img src={hireWhite} alt="Hire Talents" className='h-5 w-5' />
-                            <span>Hire Talents</span>
-                        </NavLink>
-                        <NavLink to='/internship' className={({isActive}) => `flex items-center space-x-2 text-white font-light pb-1 ${isActive ? 'border-b-2 border-white' : ''}`} onClick={() => setMenuOpen(false)}>
-                            <img src={internWhite} alt="HNG Internship" className='h-5 w-5' />
-                            <span>HNG Internship</span>
-                        </NavLink>
-                        <NavLink to='/learn' className={({isActive}) => `flex items-center space-x-2 text-white font-light pb-1 ${isActive ? 'border-b-2 border-white' : ''}`} onClick={() => setMenuOpen(false)}>
-                            <img src={adlWhite} alt="Learn" className='h-5 w-5' />
-                            <span>Learn</span>
-                        </NavLink>
-                        <NavLink to='/premium' className={({isActive}) => `flex items-center space-x-2 text-white font-light pb-1 ${isActive ? 'border-b-2 border-white' : ''}`} onClick={() => setMenuOpen(false)}>
-                            <img src={networkWhite} alt="Premium" className='h-5 w-5' />
-                            <span>Premium</span>
-                        </NavLink>
-                        <Link to='/contact' className='flex items-center space-x-2 text-white font-light bg-[#54BFFF] rounded-full border-2 border-[#AEDFFF] px-6 py-3 mt-4 justify-center' onClick={() => setMenuOpen(false)}>
+                        <div className='flex flex-col space-y-6 flex-1'>
+                            <NavLink to='/hiretalent' className={({isActive}) => `flex items-center space-x-2 text-white
+                             font-light pb-1 ${isActive ? 'border-b-2 border-white' : ''}`} onClick={() => setMenuOpen(false)}>
+                                <img src={hireWhite} alt="Hire Talents" className='h-5 w-5' />
+                                <span>Hire Talents</span>
+                            </NavLink>
+                            <NavLink to='/internship' className={({isActive}) => `flex items-center space-x-2 text-white font-light pb-1 ${isActive ? 'border-b-2 border-white' : ''}`} onClick={() => setMenuOpen(false)}>
+                                <img src={internWhite} alt="HNG Internship" className='h-5 w-5' />
+                                <span>HNG Internship</span>
+                            </NavLink>
+                            <NavLink to='/learn' className={({isActive}) => `flex items-center space-x-2 text-white font-light pb-1 ${isActive ? 'border-b-2 border-white' : ''}`} onClick={() => setMenuOpen(false)}>
+                                <img src={adlWhite} alt="Learn" className='h-5 w-5' />
+                                <span>Learn</span>
+                            </NavLink>
+                            <NavLink to='/premium' className={({isActive}) => `flex items-center space-x-2 text-white font-light pb-1 ${isActive ? 'border-b-2 border-white' : ''}`} onClick={() => setMenuOpen(false)}>
+                                <img src={networkWhite} alt="Premium" className='h-5 w-5' />
+                                <span>Premium</span>
+                            </NavLink>
+                        </div>
+                        <a
+                            href='https://wa.me/2349028495703?text=Hi%20HNG'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            className='flex items-center space-x-2 text-white font-light bg-[#54BFFF] rounded-full border-2 border-[#AEDFFF] px-6 py-3 mt-auto justify-center'
+                            onClick={() => setMenuOpen(false)}
+                        >
                             <span>Contact Us</span>
                             <img src={hngDivArrow} alt="Contact Arrow" className='h-4 w-3 text-white' />
-                        </Link>
+                        </a>
                     </div>
                 </div>
             )}
